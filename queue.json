@@ -1,22 +1,5 @@
 [
   {
-    "case": "033",
-    "file": "case-033.mp4",
-    "video_url": "https://raw.githubusercontent.com/ius-sharma/myth-files-media/main/case-033.mp4",
-    "title": "Is Milk Really Good for Cats? #shorts",
-    "description": "Milk isn't a treat for most grown-up cats. Kittens make plenty of lactase, the enzyme that digests the sugar in their mum's milk, but once they're weaned onto solid food they make less of it, so most adult cats can't digest milk properly.\nThe PDSA says that can mean vomiting, diarrhoea and stomach pain, and Cats Protection says diarrhoea is one of the most common signs. Cats like milk for its fat. The only drink an adult cat needs is water.\n\nMyth Files: busting the myths you learned in school. New case every day.\n\nSources:\n- Cats Protection, Are cats lactose intolerant?: https://cats.org.uk/cats-blog/are-cats-lactose-intolerant\n- PDSA, Vet Q&A: Can cats drink milk?: https://www.pdsa.org.uk/what-we-do/blog/vet-qa-can-cats-drink-milk\n\n#shorts #mythbusting #cats #catfacts #pets",
-    "tags": [
-      "myth busting",
-      "cats and milk",
-      "can cats drink milk",
-      "is milk bad for cats",
-      "lactose intolerant cats",
-      "cat facts",
-      "pets"
-    ],
-    "publish_at": "2026-12-25T18:30:00+05:30"
-  },
-  {
     "case": "035",
     "file": "case-035.mp4",
     "video_url": "https://raw.githubusercontent.com/ius-sharma/myth-files-media/main/case-035.mp4",
@@ -32,5 +15,22 @@
       "spiders"
     ],
     "publish_at": "2026-12-26T18:30:00+05:30"
+  },
+  {
+    "case": "037",
+    "file": "case-037.mp4",
+    "video_url": "https://raw.githubusercontent.com/ius-sharma/myth-files-media/main/case-037.mp4",
+    "title": "Does a Wagging Tail Really Mean a Happy Dog? #shorts",
+    "description": "A wagging tail doesn't always mean a happy, friendly dog. The American Kennel Club says a tail tucked between the legs can mean fear or anxiety and a slow wag can mean a dog is unsure, and VCA Animal Hospitals say a fast wag with the tail held straight up can signal aggression, and a dog may bite you even while it's wagging.\nIn a study in Current Biology, dogs wagged more to the right side of their bodies when they saw their owners and more to the left when they saw an unfamiliar, aggressive dog. So when you meet a dog, don't just watch the tail. Read the whole dog: a loose, wiggly body's the friendly sign.\n\nMyth Files: busting the myths you learned in school. New case every day.\n\nSources:\n- American Kennel Club, Why Do Dogs Wag Their Tails?: https://www.akc.org/expert-advice/lifestyle/why-do-dogs-wag-their-tails/\n- VCA Animal Hospitals, True or False: Wagging tails and purring equal happy pets: https://vcahospitals.com/resources/behavior-cat/communication/true-or-false-wagging-tails-purring-equal-happy-pets\n- Psychology Today (Stanley Coren), What a Wagging Dog Tail Really Means: https://www.psychologytoday.com/us/blog/canine-corner/201112/what-a-wagging-dog-tail-really-means-new-scientific-data\n\n#shorts #mythbusting #dogs #dogbehavior #pets",
+    "tags": [
+      "myth busting",
+      "dog wagging tail",
+      "does a wagging tail mean happy",
+      "dog body language",
+      "dog behavior",
+      "dog facts",
+      "pets"
+    ],
+    "publish_at": "2026-12-27T18:30:00+05:30"
   }
 ]
